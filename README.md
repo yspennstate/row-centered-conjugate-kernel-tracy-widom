@@ -1,5 +1,7 @@
 # Tracy–Widom fluctuations for the row-centered conjugate kernel of a random network with polynomial activation
 
+Zenodo: [doi:10.5281/zenodo.24246776](https://doi.org/10.5281/zenodo.24246776) (all versions).
+
 Yitzchak Shmalo
 
 Let Y = σ(WX/√d), where W is an m×d matrix with independent standard Gaussian entries, the N columns of X are
