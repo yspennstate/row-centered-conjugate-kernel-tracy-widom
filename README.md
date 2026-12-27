@@ -1,5 +1,7 @@
 # Tracy–Widom fluctuations for the row-centered conjugate kernel of a random network with polynomial activation
 
+[Paper (PDF)](paper/main.pdf)
+
 Zenodo: [doi:10.5281/zenodo.24246776](https://doi.org/10.5281/zenodo.24246776) (all versions).
 
 Yitzchak Shmalo
